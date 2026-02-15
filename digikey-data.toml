@@ -1,0 +1,13 @@
+
+# Digikey API data
+client_id = "example"
+client_secret = "example"
+
+# Max number of products included per BOM line in output.json/output.html
+report_product_limit = 12
+
+# Max products requested per general DigiKey query (res/cap/generic handlers)
+query_product_limit = 30
+
+# Max products requested for specific part-number lookups
+specific_query_limit = 8
